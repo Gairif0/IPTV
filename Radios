@@ -48,8 +48,8 @@ rtmp://195.23.102.206/autometadata5/ playpath=vodafone.sdp swfUrl=http://www.vod
 #EXTINF:0,#EXTINF:-1 radio="true"tvg-logo="CIDADE FM.png" group-title="RADIOS",[COLOR mediumslateblue] CIDADE FM [/COLOR]
 rtmp://195.23.102.208/cidadefmlc/ playpath=cidadefmlc.sdp swfUrl=http://cdn.radiosfm.org/swf/soundmanager2_flash9.swf pageUrl=http://www.radioonline.com.pt/#radio-cidade-fm
 #EXTINF:0, 
-#EXTINF:-1 radio="true"tvg-logo="RADIO CLUBE LAMEGO.png" group-title="RADIOS",[COLOR mediumslateblue] RADIO CLUBE LAMEGO [/COLOR]
-#EXTINF:0,rtmp://aacplus.stream10.net:1935/sfera playpath=7050 swfUrl=http://www.rclamego.pt/player/aacplayer.swf pageUrl=http://www.rclamego.pt/player/aacplayer.swf
+#EXTINF:-1 radio="true" tvg-logo="https://www.rclamego.com/upload/design/5f68f7d3962619.43822648.png" group-title="RADIOS",[COLOR mediumslateblue] RADIO CLUBE DE LAMEGO [/COLOR]
+https://stream.zeno.fm/9prct7k8h0hvv
 #EXTINF:-1 radio="true"tvg-logo="RA.png" group-title="RADIOS",[COLOR mediumslateblue] RADIO ATLANTIDA [/COLOR]
 #EXTINF:0,http://94.23.76.235:9926
 #EXTINF:-1 radio="true"tvg-logo="topfm.png" group-title="RADIOS",[COLOR mediumslateblue] MYTOPFM SM [/COLOR]
